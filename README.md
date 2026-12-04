@@ -3,57 +3,67 @@
 [![Markdown Link Check](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml)
 [![README CI](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml)
 
-## Engineer · Android & Web · Open Source
+## Software Engineer · Open-Source Contributor · Android, Python & Systems
 
-**Engineering Reliable Software.**
+**Engineering reliable software for real-world problems.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-ViviBeri-181717?style=flat&logo=github)](https://github.com/ViviBeri)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/berivivi)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat&logo=google-chrome)](https://viviberi.github.io/tax-business/)
 
-I build practical software for real-world problems — from Android apps and local-first AI to reliable infrastructure and automation.
+I build practical software for real-world problems — from Android applications and Python services to home automation, developer tooling, and local-first AI.
 
-### 🎯 Mission
+### Mission
 
-I turn messy, real-world operations problems into clean, reliable software. Android, web, automation, and local-first AI. I understand the process, design for failure, validate behavior, and improve what ships. I value dependable systems over polished demos.
+I turn operational problems into maintainable software. My approach is to understand the existing system, identify failure modes, make focused changes, add regression coverage, and validate behavior through review and CI. I value dependable engineering over demo-driven development.
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
-* **[WebCraft Pro](https://github.com/ViviBeri/webcraft-pro)** — Framework-agnostic web engineering toolkit for AI agents, with 43 reusable skills, an eight-stage delivery pipeline, and automated quality checks.
+* **[WebCraft Pro](https://github.com/ViviBeri/webcraft-pro)** — Framework-agnostic web engineering toolkit for AI agents, with reusable skills, an eight-stage delivery pipeline, and automated quality checks.
 * **Nexora AI (Private)** — Human-reviewed task workspace for revision history, workflow coordination, and local-first AI.
 * **[LeadFlow](https://github.com/ViviBeri/LeadFlow)** — Android lead discovery and management app built with Kotlin and Jetpack Compose.
-* **[OneClick AI Cover](https://github.com/ViviBeri/OneClick-AI-Cover)** — Windows-first, local AI audio workflow for vocal separation, RVC conversion, mixing, and export.
+* **[OneClick AI Cover](https://github.com/ViviBeri/OneClick-AI-Cover)** — Windows-first, local AI audio workflow for vocal separation, voice conversion, mixing, and export.
 * **[GradeCalc](https://github.com/ViviBeri/gradecalc-app)** — Offline-capable academic calculator for SGPA and CGPA.
 * **[KVB Enterprises](https://github.com/ViviBeri/tax-business)** — Bilingual business website for tax, registration, compliance, HVAC, and electrical support.
 
 ---
 
-### 🌐 Open-Source Contributions
+### Open-Source Contributions
 
 #### Selected merged contributions
 
+* **[Home Assistant Core](https://github.com/home-assistant/core):** Fixed the MCP integration's HTTP read-timeout behavior and added regression coverage for stalled initialization and retry handling ([#192414](https://github.com/home-assistant/core/pull/192414)).
 * **[Home Assistant documentation](https://github.com/home-assistant/home-assistant.io):** Documented older SolarEdge display-model setup ([#50504](https://github.com/home-assistant/home-assistant.io/pull/50504)), clarified Airzone Cloud subscription requirements ([#50414](https://github.com/home-assistant/home-assistant.io/pull/50414)), explained Tado presence modes ([#50420](https://github.com/home-assistant/home-assistant.io/pull/50420)), and updated UniFi bandwidth sensor instructions ([#50417](https://github.com/home-assistant/home-assistant.io/pull/50417)).
 * **[Quelor](https://github.com/coherera/quelor):** Added CLI benchmark tests ([#62](https://github.com/coherera/quelor/pull/62)) and deduplicated decision types across decider and trace ([#47](https://github.com/coherera/quelor/pull/47)).
 * **[OpenMed](https://github.com/maziyarpanahi/openmed):** Added regression coverage for unique packaged JSON Schema identifiers ([#5560](https://github.com/maziyarpanahi/openmed/pull/5560)).
+* **[Contribute-To-This-Project](https://github.com/Syknapse/Contribute-To-This-Project):** Added a contributor profile card ([#4820](https://github.com/Syknapse/Contribute-To-This-Project/pull/4820)).
+
+#### Active upstream contributions
+
+* **[Home Assistant Core #190195](https://github.com/home-assistant/core/pull/190195):** Proposed enabling automatic Core updates by default for eligible new Home Assistant OS installations. The PR is open and awaiting maintainer guidance on administrator opt-out support.
+* **[BharatMLStack #398](https://github.com/Meesho/BharatMLStack/pull/398):** Open documentation contribution correcting contributor fork and branch workflow instructions.
+* **[BharatMLStack #399](https://github.com/Meesho/BharatMLStack/pull/399):** Draft Python SDK fix for gRPC authentication metadata key casing, with a focused regression test. Awaiting coordination and validation.
 
 [View my full contribution history on GitHub](https://github.com/pulls?q=is%3Apr+author%3AViviBeri)
 
 ---
 
-### 🛠️ Engineering Quality & Practices
+### Engineering Quality & Practices
 
 I build systems with explicit verification and maintainability in mind:
 
-* **Automated testing:** Project-specific GitHub Actions run regression tests, Windows checks, and repository validation.
+* **Regression testing:** Add focused tests for bug fixes, edge cases, and retry behavior.
+* **CI/CD:** Use GitHub Actions for automated tests, repository checks, and quality gates.
 * **Accessibility:** WebCraft Pro includes Playwright keyboard and focus checks.
 * **Security:** WebCraft Pro runs a static security-pattern audit; OneClick AI Cover includes tests around its local API and model-trust boundaries.
 * **Human-reviewed AI:** AI can accelerate implementation, but changes are reviewed and validated before they are treated as complete.
+* **Open-source workflow:** Work through issue context, small scoped changes, review feedback, and maintainer coordination.
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 #### Languages
 
@@ -95,17 +105,17 @@ I build systems with explicit verification and maintainability in mind:
 
 ---
 
-### 🎓 Engineering Foundation
+### Engineering Foundation
 
 * **M.Sc.** Manufacturing Processing
 * **B.Tech** Mechanical Engineering
 * **Diploma** in Mechanical Engineering
-* *Additional:* IBM Cybersecurity and Generative AI
+* **Additional learning:** IBM Cybersecurity and Generative AI
 
 I bring a mechanical and operations-engineering perspective to software: understand the real process, identify failure points, build a workable system, test it, and keep improving it.
 
 ---
 
-### 🤝 Open to Collaboration
+### Open to Collaboration
 
-Open to open-source collaboration in Android, developer tooling, automation, and AI engineering.
+Open to open-source collaboration, software engineering opportunities, and contract work in Python, Android, developer tooling, automation, and AI engineering.

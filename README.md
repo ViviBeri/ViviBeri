@@ -2,7 +2,6 @@
 
 [![Markdown Link Check](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml)
 [![README CI](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml)
-[![Stats Cards](https://github.com/ViviBeri/ViviBeri/actions/workflows/stats-cards.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/stats-cards.yml)
 
 ## Software Engineer · Open-Source Contributor · Android, Python & Systems
 

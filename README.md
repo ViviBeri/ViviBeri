@@ -2,6 +2,7 @@
 
 [![Markdown Link Check](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml)
 [![README CI](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml)
+[![Stats Cards](https://github.com/ViviBeri/ViviBeri/actions/workflows/stats-cards.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/stats-cards.yml)
 
 ## Software Engineer · Open-Source Contributor · Android, Python & Systems
 
@@ -16,6 +17,22 @@ I build practical software for real-world problems — from Android applications
 ### Mission
 
 I turn operational problems into maintainable software. My approach is to understand the existing system, identify failure modes, make focused changes, add regression coverage, and validate behavior through review and CI. I value dependable engineering over demo-driven development.
+
+---
+
+### GitHub Statistics
+
+The cards below are generated with [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended) through [GitHub Readme Stats Action](https://github.com/stats-organization/github-readme-stats-action). GitHub Actions refreshes the SVG files daily and stores them in this repository.
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub statistics" width="49%" />
+  <img src="./profile/top-langs.svg" alt="Most-used programming languages" width="49%" />
+</p>
+
+<p align="center">
+  <img src="./profile/pin-webcraft-pro.svg" alt="WebCraft Pro repository card" width="49%" />
+  <img src="./profile/streak.svg" alt="GitHub contribution streak" width="49%" />
+</p>
 
 ---
 

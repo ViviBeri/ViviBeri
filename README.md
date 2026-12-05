@@ -19,6 +19,20 @@ I turn operational problems into maintainable software. My approach is to unders
 
 ---
 
+### GitHub Statistics
+
+The cards below are generated with [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended) through [GitHub Readme Stats Action](https://github.com/stats-organization/github-readme-stats-action). GitHub Actions refreshes the SVG files daily and stores them in this repository.
+
+| GitHub statistics | Most-used languages |
+|---|---|
+| ![GitHub statistics](./profile/stats.svg) | ![Most-used programming languages](./profile/top-langs.svg) |
+
+| Featured repository | Contribution streak |
+|---|---|
+| ![WebCraft Pro repository card](./profile/pin-webcraft-pro.svg) | ![GitHub contribution streak](./profile/streak.svg) |
+
+---
+
 ### Featured Projects
 
 * **[WebCraft Pro](https://github.com/ViviBeri/webcraft-pro)** — Framework-agnostic web engineering toolkit for AI agents, with reusable skills, an eight-stage delivery pipeline, and automated quality checks.

@@ -24,15 +24,13 @@ I turn operational problems into maintainable software. My approach is to unders
 
 The cards below are generated with [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended) through [GitHub Readme Stats Action](https://github.com/stats-organization/github-readme-stats-action). GitHub Actions refreshes the SVG files daily and stores them in this repository.
 
-<p align="center">
-  <img src="./profile/stats.svg" alt="GitHub statistics" width="49%" />
-  <img src="./profile/top-langs.svg" alt="Most-used programming languages" width="49%" />
-</p>
+| GitHub statistics | Most-used languages |
+|---|---|
+| ![GitHub statistics](./profile/stats.svg) | ![Most-used programming languages](./profile/top-langs.svg) |
 
-<p align="center">
-  <img src="./profile/pin-webcraft-pro.svg" alt="WebCraft Pro repository card" width="49%" />
-  <img src="./profile/streak.svg" alt="GitHub contribution streak" width="49%" />
-</p>
+| Featured repository | Contribution streak |
+|---|---|
+| ![WebCraft Pro repository card](./profile/pin-webcraft-pro.svg) | ![GitHub contribution streak](./profile/streak.svg) |
 
 ---
 

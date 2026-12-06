@@ -3,13 +3,13 @@
   <desc id="desc">Minimal Swiss editorial banner with dotted halftone lettering, warm-white typography on a charcoal background with a restrained red accent.</desc>
   <defs>
     <pattern id="halftone" width="13" height="13" patternUnits="userSpaceOnUse">
-      <circle cx="3.2" cy="3.2" r="2.25" fill="#171717"/>
+      <circle cx="3.2" cy="3.2" r="2.25" fill="#f7f5ef"/>
     </pattern>
     <clipPath id="wordmark">
       <text x="64" y="188" font-family="Arial, Helvetica, sans-serif" font-size="154" font-weight="800" letter-spacing="-8">ViviBeri</text>
     </clipPath>
   </defs>
-  <rect width="1200" height="400" fill="#f7f5ef"/>
+  <rect width="1200" height="400" fill="#171717"/>
   <line x1="64" y1="48" x2="1136" y2="48" stroke="#f7f5ef" stroke-width="2"/>
   <rect x="0" y="0" width="1200" height="400" fill="url(#halftone)" clip-path="url(#wordmark)"/>
   <text x="66" y="270" fill="#f7f5ef" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="800" letter-spacing="1.1">ENGINEERING SYSTEMS THAT SHIP</text>

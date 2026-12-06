@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="./assets/viviberi-editorial-banner.gif" width="100%" alt="ViviBeri — Engineering systems that ship. Software engineer, open-source contributor and automation builder." />
-</p>
-
 # VIVIAN
+
+![ViviBeri — Engineering systems that ship. Software engineer, open-source contributor and automation builder.](./assets/viviberi-editorial-banner.gif)
 
 [![Markdown Link Check](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml)
 [![README CI](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml)

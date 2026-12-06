@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
   <title id="title">ViviBeri — Engineering systems that ship</title>
-  <desc id="desc">Minimal Swiss editorial banner with dotted halftone lettering, black typography and a restrained red accent.</desc>
+  <desc id="desc">Minimal Swiss editorial banner with dotted halftone lettering, warm-white typography on a charcoal background with a restrained red accent.</desc>
   <defs>
     <pattern id="halftone" width="13" height="13" patternUnits="userSpaceOnUse">
       <circle cx="3.2" cy="3.2" r="2.25" fill="#171717"/>
@@ -10,13 +10,13 @@
     </clipPath>
   </defs>
   <rect width="1200" height="400" fill="#f7f5ef"/>
-  <line x1="64" y1="48" x2="1136" y2="48" stroke="#171717" stroke-width="2"/>
+  <line x1="64" y1="48" x2="1136" y2="48" stroke="#f7f5ef" stroke-width="2"/>
   <rect x="0" y="0" width="1200" height="400" fill="url(#halftone)" clip-path="url(#wordmark)"/>
-  <text x="66" y="270" fill="#171717" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="800" letter-spacing="1.1">ENGINEERING SYSTEMS THAT SHIP</text>
+  <text x="66" y="270" fill="#f7f5ef" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="800" letter-spacing="1.1">ENGINEERING SYSTEMS THAT SHIP</text>
   <rect x="1080" y="233" width="18" height="38" fill="#c9252b"/>
-  <line x1="66" y1="310" x2="1136" y2="310" stroke="#171717" stroke-width="2"/>
+  <line x1="66" y1="310" x2="1136" y2="310" stroke="#f7f5ef" stroke-width="2"/>
   <line x1="66" y1="310" x2="255" y2="310" stroke="#c9252b" stroke-width="5">
     <animate attributeName="x2" values="255;930;255" dur="6s" repeatCount="indefinite"/>
   </line>
-  <text x="66" y="365" fill="#171717" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500" letter-spacing="3">BUILD  /  AUTOMATE  /  DESIGN  /  DEPLOY</text>
+  <text x="66" y="365" fill="#f7f5ef" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500" letter-spacing="3">BUILD  /  AUTOMATE  /  DESIGN  /  DEPLOY</text>
 </svg>

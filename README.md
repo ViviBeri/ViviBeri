@@ -5,15 +5,15 @@
 [![Markdown Link Check](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml)
 [![README CI](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/readme.yml)
 
-## Software Engineer · Open-Source Contributor · Android, Python & Systems
+## Software Engineer · Open-Source Contributor · Rust, Android, Python & Systems
 
 **Engineering reliable software for real-world problems.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-ViviBeri-181717?style=flat&logo=github)](https://github.com/ViviBeri)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/berivivi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat&logo=google-chrome)](https://viviberi.github.io/tax-business/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat&logo=google-chrome)](https://viviberi.github.io/portfolio/)
 
-I build practical software for real-world problems — from Android applications and Python services to home automation, developer tooling, and local-first AI.
+I build practical software for real-world problems — from Rust and Android applications to Python services, home automation, developer tooling, and local-first AI.
 
 ### Mission
 
@@ -83,6 +83,7 @@ I build systems with explicit verification and maintainability in mind:
 
 #### Languages
 
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -123,10 +124,8 @@ I build systems with explicit verification and maintainability in mind:
 
 ### Engineering Foundation
 
-* **M.Sc.** Manufacturing Processing
+* **M.Tech** Manufacturing Processing
 * **B.Tech** Mechanical Engineering
-* **Diploma** in Mechanical Engineering
-* **Additional learning:** IBM Cybersecurity and Generative AI
 
 I bring a mechanical and operations-engineering perspective to software: understand the real process, identify failure points, build a workable system, test it, and keep improving it.
 
@@ -134,4 +133,4 @@ I bring a mechanical and operations-engineering perspective to software: underst
 
 ### Open to Collaboration
 
-Open to open-source collaboration, software engineering opportunities, and contract work in Python, Android, developer tooling, automation, and AI engineering.
+Open to open-source collaboration, software engineering opportunities, and contract work in Rust, Python, Android, developer tooling, automation, and AI engineering.

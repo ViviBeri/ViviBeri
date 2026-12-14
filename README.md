@@ -1,5 +1,7 @@
 # VIVIAN
 
+**Last automated maintenance:** <!-- DAILY_MAINTENANCE_TIMESTAMP -->Not yet recorded<!-- /DAILY_MAINTENANCE_TIMESTAMP -->
+
 ![ViviBeri — Engineering systems that ship. Software engineer, open-source contributor and automation builder.](./assets/viviberi-editorial-banner-inverted.svg)
 
 [![Markdown Link Check](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml/badge.svg?branch=main)](https://github.com/ViviBeri/ViviBeri/actions/workflows/markdown-links.yml)

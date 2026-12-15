@@ -98,6 +98,24 @@ A record of contributions made to projects maintained by the wider open-source c
 
 **Skills demonstrated:** Technical documentation, issue analysis, troubleshooting, cross-platform developer experience, maintainer collaboration, and CI verification.
 
+
+### Social Media Hacker List — Postmill listing
+
+- **Pull request:** [#280 — Add Postmill to the multi-platform list](https://github.com/MobileFirstLLC/social-media-hacker-list/pull/280)
+- **Repository:** [MobileFirstLLC/social-media-hacker-list](https://github.com/MobileFirstLLC/social-media-hacker-list)
+- **Status:** Approved and merged
+- **Merged on:** December 14, 2026
+- **Merge commit:** [16fd2a16818780225e4ce5e40f8ea5f5247c7401](https://github.com/MobileFirstLLC/social-media-hacker-list/commit/16fd2a16818780225e4ce5e40f8ea5f5247c7401)
+- **Maintainer review:** Approved by `nkrusch` on December 14, 2026.
+- **Files changed:** 1 (README)
+- **Change summary:**
+  - Added Postmill to the Multi-platform section in alphabetical order.
+  - Documented its web platform, AGPL-3.0 license, self-hosting support, publishing calendar, multi-channel scheduling, analytics, unified engagement inbox, and media editor.
+  - Kept the change limited to one new README entry; no existing entries were modified or removed.
+- **Validation:** The upstream maintainer approved the pull request and merged it into `main`.
+
+**Skills demonstrated:** Open-source project evaluation, repository activity verification, technical documentation, alphabetized list maintenance, focused pull-request scope, and maintainer-reviewed collaboration.
+
 ---
 
 *Only merged contributions are listed in the section above. Work that is still under review should be recorded separately and must not be presented as merged.*

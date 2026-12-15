@@ -57,7 +57,7 @@ The cards below are generated with [GitHub Stats Extended](https://github.com/st
 * **[Quelor](https://github.com/coherera/quelor):** Added CLI benchmark tests ([#62](https://github.com/coherera/quelor/pull/62)) and deduplicated decision types across decider and trace ([#47](https://github.com/coherera/quelor/pull/47)).
 * **[OpenMed](https://github.com/maziyarpanahi/openmed):** Added regression coverage for unique packaged JSON Schema identifiers ([#5560](https://github.com/maziyarpanahi/openmed/pull/5560)).
 * **[Contribute-To-This-Project](https://github.com/Syknapse/Contribute-To-This-Project):** Added a contributor profile card ([#4820](https://github.com/Syknapse/Contribute-To-This-Project/pull/4820)).
-* **[Social Media Hacker List](https://github.com/MobileFirstLLC/social-media-hacker-list):** Added [Postmill](https://postmill.ai), an actively maintained, self-hostable social media management platform, to the Multi-platform section ([#280](https://github.com/MobileFirstLLC/social-media-hacker-list/pull/280)); approved by maintainer `nkrusch` and merged.
+* **[Social Media Hacker List](https://github.com/MobileFirstLLC/social-media-hacker-list):** Added [Postmill](https://postmill.ai), a self-hostable social media management platform, to the Multi-platform section ([#280](https://github.com/MobileFirstLLC/social-media-hacker-list/pull/280)); approved by maintainer `nkrusch` and merged.
 
 #### Active upstream contributions
 
